@@ -1,0 +1,9 @@
+# Core dependencies (minimal, intentionally)
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Will add as needed during development:
+# numpy - for statistical calculations
+# pandas - for time-series analysis
+# flask - for API (if we add it)
+# sqlalchemy - for persistence (if we upgrade from file-based)
